@@ -1,6 +1,6 @@
 ### Hi, I'm Dmitry (`oviron`)
 
-Building native desktop & mobile tools, network utilities, and developer MCP servers.
+Building native desktop & mobile tools, network utilities, evidence-first genealogy tools, and developer MCP servers.
 
 ---
 
@@ -27,6 +27,24 @@ flowchart LR
 | **[oviron/utls](https://github.com/oviron/utls)** | Firefox 158, Chrome 155, P-256 key-share & zstd CVE fixes on `MetaCubeX/utls` | Temporary bridge until upstream catches up |
 
 > `oviron/mihomo` and `oviron/utls` are **temporary upstream patchsets** — every patch is dropped on rebase as soon as upstream merges an equivalent.
+
+---
+
+## <img src="https://raw.githubusercontent.com/oviron/genealogy-atlas/main/public/favicon.svg" width="24" height="24" align="absmiddle">&nbsp; Evidence-First Genealogy
+
+Open-source archival research toolkit & 100% client-side family atlas — built to keep AI investigations source-cited, privacy-safe, and visually verifiable.
+
+```mermaid
+flowchart LR
+  GK["<b>oviron/genealogy-agent-kit</b><br/>AI Skills · Guardrails · genkit CLI"] -->|"canonical data/ + sources/"| GA["<b>oviron/genealogy-atlas</b><br/>Browser Web Atlas"]
+  GED["GEDCOM 5.5.1 · .zip · .json"] --> GA
+  GA -->|"zero backend · GitHub Pages"| DEMO["<b>oviron.github.io/genealogy-atlas</b><br/>Live Interactive Demo"]
+```
+
+| Repository | Description | Role |
+| :--- | :--- | :--- |
+| **[oviron/genealogy-agent-kit](https://github.com/oviron/genealogy-agent-kit)** | Agent skills, context firewall, multi-agent GPS verification & zero-dependency `genkit` CLI (Python 3.10+) | Research engine & CLI |
+| **[oviron/genealogy-atlas](https://github.com/oviron/genealogy-atlas)** | Privacy-first React web atlas: split paternal/maternal tree, migration maps, timelines & scan lightbox ([Live Demo](https://oviron.github.io/genealogy-atlas/)) | Standalone browser explorer |
 
 ---
 
