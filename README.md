@@ -6,11 +6,11 @@ Building native desktop & mobile tools, network utilities, evidence-first geneal
 
 ## <img src="https://raw.githubusercontent.com/oviron/flint/main/assets/icon-1024.png" width="26" height="26" align="absmiddle">&nbsp; Flint Ecosystem
 
-Open-source proxy clients for macOS, Windows, and Android built on the **mihomo** core — native UI, zero ads, zero telemetry.
+Open-source proxy clients for macOS, Windows, Linux, and Android built on the **mihomo** core — native UI, zero ads, zero telemetry.
 
 ```mermaid
 flowchart LR
-  FD["<b>oviron/flint</b><br/>macOS · Windows"] --> MH
+  FD["<b>oviron/flint</b><br/>macOS · Windows · Linux"] --> MH
   FA["<b>oviron/flint-android</b><br/>Android app"] --> LM["<b>oviron/libmihomo-android</b><br/>Android JNI .aar"]
   LM -. "stable: upstream" .-> UP["MetaCubeX/mihomo"]
   LM -. "compat/full builds" .-> MH["<b>oviron/mihomo</b><br/>temporary patchset"]
@@ -20,7 +20,7 @@ flowchart LR
 
 | Repository | Description | Role |
 | :--- | :--- | :--- |
-| **[oviron/flint](https://github.com/oviron/flint)** | Native desktop proxy client (macOS AppKit & Windows WPF) over a shared Go engine | Standalone app |
+| **[oviron/flint](https://github.com/oviron/flint)** | Native desktop proxy client (macOS AppKit, Windows WPF & Linux GTK 4) over a shared Go engine | Standalone app |
 | **[oviron/flint-android](https://github.com/oviron/flint-android)** | Android Material 3 proxy client running mihomo via native JNI | Standalone app |
 | **[oviron/libmihomo-android](https://github.com/oviron/libmihomo-android)** | Standalone GPL-3.0 Android JNI `.aar` library (`libclash.so`, 16 KB aligned) | Standalone library |
 | **[oviron/mihomo](https://github.com/oviron/mihomo)** | Layered patchset on `MetaCubeX/mihomo` (`utls` / `compat` / `full`) for Xray-core 26.11.9 interop | Temporary bridge until upstream catches up |
