@@ -1,68 +1,120 @@
-### Hi, I'm Dmitry (`oviron`)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="Dmitry Avdonkin (@oviron) — Native Apps, Network Engineering, AI &amp; MCP Tooling, Open Source" src="./assets/hero-dark.png" width="100%">
+  </picture>
+</p>
 
-Building native desktop & mobile tools, network utilities, evidence-first genealogy tools, and developer MCP servers.
+<p align="center">
+  <a href="https://github.com/oviron"><img src="https://img.shields.io/badge/Contributions_(1y)-22k%2B-2ea043?style=flat-square&logo=github&logoColor=white" alt="22k+ Contributions"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged+-user%3Aoviron+is%3Apublic"><img src="https://img.shields.io/badge/Merged_OSS_PRs-96%2B-1f6feb?style=flat-square&logo=git&logoColor=white" alt="96+ Merged OSS PRs"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged+-user%3Aoviron+is%3Apublic"><img src="https://img.shields.io/badge/Upstream_Repos-16-d29922?style=flat-square" alt="16 Upstream Repos"></a>
+  <a href="https://github.com/oviron?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-55%2B-30363d?style=flat-square" alt="55+ Public Repos"></a>
+  <img src="https://img.shields.io/badge/Stack-Go_%C2%B7_Swift_%C2%B7_C%23_%C2%B7_TS_%C2%B7_Python_%C2%B7_Kotlin_%C2%B7_C-21262d?style=flat-square" alt="Tech Stack">
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/oviron/flint"><img src="https://img.shields.io/badge/Flint-Desktop-161b22?style=flat-square&logo=go&logoColor=58a6ff" alt="Flint Desktop"></a>
+  <a href="https://github.com/oviron/flint-android"><img src="https://img.shields.io/badge/Flint-Android-161b22?style=flat-square&logo=android&logoColor=3fb950" alt="Flint Android"></a>
+  <a href="https://github.com/oviron/regram"><img src="https://img.shields.io/badge/Regram-Win11-161b22?style=flat-square&logo=telegram&logoColor=79c0ff" alt="Regram"></a>
+  <a href="https://github.com/oviron/taugram"><img src="https://img.shields.io/badge/Taugram-macOS-161b22?style=flat-square&logo=apple&logoColor=e6edf3" alt="Taugram"></a>
+  <a href="https://github.com/oviron/NagramXF"><img src="https://img.shields.io/badge/NagramXF-Android-161b22?style=flat-square&logo=telegram&logoColor=79c0ff" alt="NagramXF"></a>
+  <a href="https://github.com/oviron/genealogy-agent-kit"><img src="https://img.shields.io/badge/Genealogy-Kit_%26_Atlas-161b22?style=flat-square&logo=leaflet&logoColor=3fb950" alt="Genealogy"></a>
+  <a href="https://github.com/oviron/antigravity-langpack"><img src="https://img.shields.io/badge/Antigravity-Langpack-161b22?style=flat-square&logo=visualstudiocode&logoColor=e5a04b" alt="Antigravity Langpack"></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Aoviron+is%3Aopen+is%3Apublic"><img src="https://img.shields.io/badge/My_Open_PRs-live-161b22?style=flat-square&logo=github&logoColor=e5a04b" alt="My Open PRs"></a>
+</p>
 
-## <img src="https://raw.githubusercontent.com/oviron/flint/main/assets/icon-1024.png" width="26" height="26" align="absmiddle">&nbsp; Flint Ecosystem
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ecosystem-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ecosystem-light.svg">
+    <img alt="Oviron Open-Source Ecosystem" src="./assets/ecosystem-dark.svg" width="100%">
+  </picture>
+</p>
 
-Open-source proxy clients for macOS, Windows, Linux, and Android built on the **mihomo** core — native UI, zero ads, zero telemetry.
+### Core Projects &amp; Maintained Forks
 
-```mermaid
-flowchart LR
-  FD["<b>oviron/flint</b><br/>macOS · Windows · Linux"] --> MH
-  FA["<b>oviron/flint-android</b><br/>Android app"] --> LM["<b>oviron/libmihomo-android</b><br/>Android JNI .aar"]
-  LM -. "stable: upstream" .-> UP["MetaCubeX/mihomo"]
-  LM -. "compat/full builds" .-> MH["<b>oviron/mihomo</b><br/>temporary patchset"]
-  MH --> UT["<b>oviron/utls</b><br/>temporary patchset"]
-  MH -. "rebased onto" .-> UP
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Flint Network Stack</strong><br>
+      <sub>Native proxy clients on <code>mihomo</code> — zero ads, zero telemetry.</sub>
+      <ul>
+        <li><a href="https://github.com/oviron/flint"><b>flint</b></a> <code>Own</code> — Desktop client (macOS AppKit, Windows WPF, Linux GTK 4) over one Go engine</li>
+        <li><a href="https://github.com/oviron/flint-android"><b>flint-android</b></a> <code>Own</code> — Android Material 3 client over native JNI</li>
+        <li><a href="https://github.com/oviron/libmihomo-android"><b>libmihomo-android</b></a> <code>Own</code> — Standalone GPL-3.0 JNI <code>.aar</code> (16 KB aligned)</li>
+        <li><a href="https://github.com/oviron/mihomo"><b>mihomo</b></a> &amp; <a href="https://github.com/oviron/utls"><b>utls</b></a> <code>Patchset</code> — Temporary bridges for Xray 26.11 interop, FF 158 &amp; Chrome 155 until upstream merges</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Telegram Clients Suite</strong><br>
+      <sub>Maintained multi-platform forks with Ghost Mode, history &amp; fixes.</sub>
+      <ul>
+        <li><a href="https://github.com/oviron/regram"><b>regram</b></a> <code>Fork</code> — Windows 11 client (Fluent 2 Cool Slate UI, Ghost Mode, edit history, auto-updates)</li>
+        <li><a href="https://github.com/oviron/taugram"><b>taugram</b></a> <code>Fork</code> — Native macOS Swift client with Ghost Mode, saved deleted messages &amp; chat locks</li>
+        <li><a href="https://github.com/oviron/NagramXF"><b>NagramXF</b></a> <code>Fork</code> — Feature-rich Android client + <a href="https://github.com/oviron/NagramXF-personal"><b>NagramXF-personal</b></a> canary build</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Evidence-First Genealogy</strong><br>
+      <sub>Source-cited archival research &amp; 100% client-side family atlas.</sub>
+      <ul>
+        <li><a href="https://github.com/oviron/genealogy-agent-kit"><b>genealogy-agent-kit</b></a> <code>Own</code> — AI agent skills, context firewall, multi-agent verification &amp; zero-dep <code>genkit</code> CLI</li>
+        <li><a href="https://github.com/oviron/genealogy-atlas"><b>genealogy-atlas</b></a> <code>Own</code> — Client-side React atlas: paternal/maternal trees, migration maps &amp; timelines (<a href="https://oviron.github.io/genealogy-atlas/">Live Demo</a>)</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>AI, MCP &amp; Developer Tooling</strong><br>
+      <sub>Localization, multi-account routing, macOS widgets &amp; MCP servers.</sub>
+      <ul>
+        <li><a href="https://github.com/oviron/antigravity-langpack"><b>antigravity-langpack</b></a> <code>Fork</code> — 15 offline locales (2,865 terms) for Antigravity IDE &amp; VS Code</li>
+        <li><a href="https://github.com/oviron/teamclaude"><b>teamclaude</b></a> <code>Fork</code> — Multi-account quota-rotating proxy for Claude Code &amp; Codex</li>
+        <li><a href="https://github.com/oviron/slack-personal-mcp"><b>slack-personal-mcp</b></a>, <a href="https://github.com/oviron/zerro-mcp"><b>zerro-mcp</b></a>, <a href="https://github.com/oviron/openrouter-admin-mcp"><b>openrouter-admin-mcp</b></a> <code>Own</code> &amp; <a href="https://github.com/oviron/whatsapp-mcp"><b>whatsapp-mcp</b></a> <code>Fork</code></li>
+        <li><a href="https://github.com/oviron/qwen-bar"><b>qwen-bar</b></a> &amp; <a href="https://github.com/oviron/claude-session-widget"><b>claude-session-widget</b></a> <code>Own</code> — Native Swift menu-bar tools</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-| Repository | Description | Role |
-| :--- | :--- | :--- |
-| **[oviron/flint](https://github.com/oviron/flint)** | Native desktop proxy client (macOS AppKit, Windows WPF & Linux GTK 4) over a shared Go engine | Standalone app |
-| **[oviron/flint-android](https://github.com/oviron/flint-android)** | Android Material 3 proxy client running mihomo via native JNI | Standalone app |
-| **[oviron/libmihomo-android](https://github.com/oviron/libmihomo-android)** | Standalone GPL-3.0 Android JNI `.aar` library (`libclash.so`, 16 KB aligned) | Standalone library |
-| **[oviron/mihomo](https://github.com/oviron/mihomo)** | Layered patchset on `MetaCubeX/mihomo` (`utls` / `compat` / `full`) for Xray-core 26.11.9 interop | Temporary bridge until upstream catches up |
-| **[oviron/utls](https://github.com/oviron/utls)** | Firefox 158, Chrome 155, P-256 key-share & zstd CVE fixes on `MetaCubeX/utls` | Temporary bridge until upstream catches up |
+### Upstream Open-Source Contributions
 
-> `oviron/mihomo` and `oviron/utls` are **temporary upstream patchsets** — every patch is dropped on rebase as soon as upstream merges an equivalent.
+<p>
+  <a href="https://github.com/rodrigopg/whatsapp-mcp/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged"><img src="https://img.shields.io/badge/whatsapp--mcp-27_merged-2ea043?style=flat-square" alt="whatsapp-mcp 27 merged"></a>
+  <a href="https://github.com/KarpelesLab/teamclaude/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged"><img src="https://img.shields.io/badge/teamclaude-21_merged-2ea043?style=flat-square" alt="teamclaude 21 merged"></a>
+  <a href="https://github.com/jameszeroX/XKeen/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged"><img src="https://img.shields.io/badge/XKeen-20_merged-2ea043?style=flat-square" alt="XKeen 20 merged"></a>
+  <a href="https://github.com/Keeperorowner/NagramXF/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged"><img src="https://img.shields.io/badge/NagramXF-8_merged-2ea043?style=flat-square" alt="NagramXF 8 merged"></a>
+  <a href="https://github.com/kidzyaka/taugram/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged"><img src="https://img.shields.io/badge/taugram-3_merged-2ea043?style=flat-square" alt="taugram 3 merged"></a>
+  <a href="https://github.com/ryykitty/twitch-patched/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged"><img src="https://img.shields.io/badge/twitch--patched-3_merged-2ea043?style=flat-square" alt="twitch-patched 3 merged"></a>
+  <a href="https://github.com/crimera/piko/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged"><img src="https://img.shields.io/badge/piko-2_merged-2ea043?style=flat-square" alt="piko 2 merged"></a>
+  <a href="https://github.com/telegramdesktop/tdesktop/pulls?q=is%3Apr+author%3Aoviron+is%3Amerged"><img src="https://img.shields.io/badge/tdesktop-merged-2ea043?style=flat-square" alt="tdesktop merged"></a>
+  <a href="https://github.com/refraction-networking/utls/pulls?q=is%3Apr+author%3Aoviron"><img src="https://img.shields.io/badge/refraction--networking%2Futls-PR_open-1f6feb?style=flat-square" alt="utls PR open"></a>
+  <a href="https://github.com/TelegramMessenger/Telegram-Android/pulls?q=is%3Apr+author%3Aoviron"><img src="https://img.shields.io/badge/Telegram--Android-PRs_open-1f6feb?style=flat-square" alt="Telegram-Android PRs open"></a>
+  <a href="https://github.com/TelegramMessenger/telegram-macos/pulls?q=is%3Apr+author%3Aoviron"><img src="https://img.shields.io/badge/telegram--macos-PRs_open-1f6feb?style=flat-square" alt="telegram-macos PRs open"></a>
+</p>
 
----
+<details>
+<summary><b>More Utilities, Smart Home &amp; MCP Forks</b></summary>
+<br>
 
-## <img src="https://raw.githubusercontent.com/oviron/genealogy-atlas/main/public/favicon.svg" width="24" height="24" align="absmiddle">&nbsp; Evidence-First Genealogy
-
-Open-source archival research toolkit & 100% client-side family atlas — built to keep AI investigations source-cited, privacy-safe, and visually verifiable.
-
-```mermaid
-flowchart LR
-  GK["<b>oviron/genealogy-agent-kit</b><br/>AI Skills · Guardrails · genkit CLI"] -->|"canonical data/ + sources/"| GA["<b>oviron/genealogy-atlas</b><br/>Browser Web Atlas"]
-  GED["GEDCOM 5.5.1 · .zip · .json"] --> GA
-  GA -->|"zero backend · GitHub Pages"| DEMO["<b>oviron.github.io/genealogy-atlas</b><br/>Live Interactive Demo"]
-```
-
-| Repository | Description | Role |
-| :--- | :--- | :--- |
-| **[oviron/genealogy-agent-kit](https://github.com/oviron/genealogy-agent-kit)** | Agent skills, context firewall, multi-agent GPS verification & zero-dependency `genkit` CLI (Python 3.10+) | Research engine & CLI |
-| **[oviron/genealogy-atlas](https://github.com/oviron/genealogy-atlas)** | Privacy-first React web atlas: split paternal/maternal tree, migration maps, timelines & scan lightbox ([Live Demo](https://oviron.github.io/genealogy-atlas/)) | Standalone browser explorer |
-
----
-
-## Other Projects
-
-**Desktop & System Utilities**
-- **[AyuGramDesktop](https://github.com/oviron/AyuGramDesktop)** — Maintained AyuGram Desktop fork rebased onto Telegram Desktop 7.2.5.
+**Desktop, Mobile &amp; TV Utilities**
 - **[Awake](https://github.com/oviron/Awake)** — Native macOS keep-awake app with thermal cutoff, verified power state, and authenticated helper.
 - **[SnipFix](https://github.com/oviron/SnipFix)** — Exact screenshot colors on Windows with HDR enabled.
 - **[Switchy](https://github.com/oviron/Switchy)** — 19 KB runtime-free Caps Lock keyboard layout switcher for Windows.
 - **[lumen-webos](https://github.com/oviron/lumen-webos)** — GPU-light tvOS-style home screen for rooted LG webOS TVs.
+- **[elder-shell](https://github.com/oviron/elder-shell)** — Android 14+ Device Owner &amp; Lock Task shell for elderly users.
+- **[russia-history-map](https://github.com/oviron/russia-history-map)** — Interactive historical atlas of Russian borders (862–2026).
+- **[Throne](https://github.com/oviron/Throne)** &amp; **[GmsCore](https://github.com/oviron/GmsCore)** — Maintained forks for sing-box GUI and free Play Services.
 
-**Developer & MCP Tools**
-- **[teamclaude](https://github.com/oviron/teamclaude)** — Multi-account proxy for Claude Code & Codex with quota rotation.
-- **[slack-personal-mcp](https://github.com/oviron/slack-personal-mcp)** — MCP server for Slack on personal user tokens.
-- **[zerro-mcp](https://github.com/oviron/zerro-mcp)** & **[zenmoney-mcp](https://github.com/oviron/zenmoney-mcp)** — Envelope budgeting & ZenMoney MCP servers.
-- **[openrouter-admin-mcp](https://github.com/oviron/openrouter-admin-mcp)** — OpenRouter management API MCP server.
-- **[whatsapp-mcp](https://github.com/oviron/whatsapp-mcp)** — Fork with bridge timeouts, quoted replies, and `@mentions`.
+**Smart Home, Finance &amp; Commerce MCPs**
+- **[zenmoney-mcp](https://github.com/oviron/zenmoney-mcp)** &amp; **[zerro](https://github.com/oviron/zerro)** — ZenMoney transaction editing, reconciliation &amp; envelope budgeting.
+- **[dreame-cli](https://github.com/oviron/dreame-cli)** — CLI &amp; read-only MCP server for Dreame robot vacuums.
+- **[yandex-iot-mcp](https://github.com/oviron/yandex-iot-mcp)** — MCP server for Yandex Smart Home (Alice) devices and scenarios.
+- **[ozon-mcp](https://github.com/oviron/ozon-mcp)** &amp; **[ru-shop-search](https://github.com/oviron/ru-shop-search)** — Buyer account &amp; multi-marketplace search MCP servers.
+
+</details>
 
 ---
 
