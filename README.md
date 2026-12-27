@@ -17,6 +17,7 @@
 <p align="center">
   <a href="https://github.com/oviron/flint"><img src="https://img.shields.io/badge/Flint-Desktop-161b22?style=flat-square&logo=go&logoColor=58a6ff" alt="Flint Desktop"></a>
   <a href="https://github.com/oviron/flint-android"><img src="https://img.shields.io/badge/Flint-Android-161b22?style=flat-square&logo=android&logoColor=3fb950" alt="Flint Android"></a>
+  <a href="https://github.com/oviron/drowse"><img src="https://img.shields.io/badge/Drowse-macOS-161b22?style=flat-square&logo=claude&logoColor=d97757" alt="Drowse"></a>
   <a href="https://github.com/oviron/regram"><img src="https://img.shields.io/badge/Regram-Win11-161b22?style=flat-square&logo=telegram&logoColor=79c0ff" alt="Regram"></a>
   <a href="https://github.com/oviron/taugram"><img src="https://img.shields.io/badge/Taugram-macOS-161b22?style=flat-square&logo=apple&logoColor=e6edf3" alt="Taugram"></a>
   <a href="https://github.com/oviron/NagramXF"><img src="https://img.shields.io/badge/NagramXF-Android-161b22?style=flat-square&logo=telegram&logoColor=79c0ff" alt="NagramXF"></a>
@@ -68,8 +69,9 @@
     </td>
     <td width="50%" valign="top">
       <strong>AI, MCP &amp; Developer Tooling</strong><br>
-      <sub>Localization, multi-account routing, macOS widgets &amp; MCP servers.</sub>
+      <sub>Session sleep, shared MCP servers, multi-account routing &amp; localization.</sub>
       <ul>
+        <li><a href="https://github.com/oviron/drowse"><b>drowse</b></a> <code>Own</code> — Idle Claude Code sessions sleep like browser tabs; MCP servers are shared and start on demand (macOS menu bar)</li>
         <li><a href="https://github.com/oviron/antigravity-langpack"><b>antigravity-langpack</b></a> <code>Fork</code> — 15 offline locales (2,865 terms) for Antigravity IDE &amp; VS Code</li>
         <li><a href="https://github.com/oviron/teamclaude"><b>teamclaude</b></a> <code>Fork</code> — Multi-account quota-rotating proxy for Claude Code &amp; Codex</li>
         <li><a href="https://github.com/oviron/slack-personal-mcp"><b>slack-personal-mcp</b></a>, <a href="https://github.com/oviron/zerro-mcp"><b>zerro-mcp</b></a>, <a href="https://github.com/oviron/openrouter-admin-mcp"><b>openrouter-admin-mcp</b></a> <code>Own</code> &amp; <a href="https://github.com/oviron/whatsapp-mcp"><b>whatsapp-mcp</b></a> <code>Fork</code></li>
