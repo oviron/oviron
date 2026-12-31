@@ -32,7 +32,7 @@ My main project: proxy clients with a native window on every system, no ads, tel
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/oviron/Switchy"><img src="./brand/banner-Switchy.jpg" alt="Switchy"></a><br>Caps Lock switches the keyboard layout. One tiny file, no installer. <i>Fork</i></td>
-<td valign="top"><a href="https://github.com/oviron/discord-drover-rs"><img src="./brand/banner-discord-drover-rs.jpg" alt="Discord Drover RS"></a><br>Sends Discord through a proxy and gets voice chats past local blocks, without drivers. The <a href="https://github.com/oviron/discord-drover">Pascal version</a> is maintained too.</td>
+<td valign="top"><a href="https://github.com/oviron/discord-drover-rs"><img src="./brand/banner-discord-drover-rs.jpg" alt="Discord Drover RS"></a><br>Sends Discord through a proxy and can help where voice chat is blocked, without drivers. The <a href="https://github.com/oviron/discord-drover">Pascal version</a> is maintained too.</td>
 </tr>
 </table>
 
