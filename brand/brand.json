@@ -1,0 +1,167 @@
+{
+ "SnipFix": {
+  "t": "SnipFix",
+  "s": "Exact colours in Windows screenshots with HDR on",
+  "m": "Windows 10, 11 · C · no runtime",
+  "c": "#1FD1B2",
+  "bg": "#061414"
+ },
+ "Switchy": {
+  "t": "Switchy",
+  "s": "Keyboard layout on Caps Lock for Windows",
+  "m": "Windows 10, 11 · C · no runtime",
+  "c": "#1FD1B2",
+  "bg": "#061414",
+  "shift": 8
+ },
+ "discord-drover-rs": {
+  "t": "Discord Drover RS",
+  "s": "Proxy and voice bypass for Discord on Windows, in one file",
+  "m": "Windows · Rust · no drivers",
+  "c": "#9D90FF",
+  "bg": "#0B0B13",
+  "ts": 0.93
+ },
+ "discord-drover": {
+  "t": "Discord Drover",
+  "s": "Proxy settings for Discord on Windows",
+  "m": "fork of hdrover/discord-drover",
+  "c": "#9D90FF",
+  "bg": "#0B0B13"
+ },
+ "yandex-station-mcp": {
+  "t": "Yandex Station MCP",
+  "s": "Let an AI agent speak through your Alice speakers",
+  "m": "MCP server · Python · QR login",
+  "c": "#A78BFA",
+  "bg": "#0B0C10",
+  "ts": 0.87
+ },
+ "xiaomi-cloud-mcp": {
+  "t": "Xiaomi Cloud MCP",
+  "s": "Your Mi Home devices as tools for AI agents",
+  "m": "MCP server · Python · QR login",
+  "c": "#FF8A3D",
+  "bg": "#0B0C10",
+  "ts": 0.92
+ },
+ "tuya-sharing-mcp": {
+  "t": "Tuya Sharing MCP",
+  "s": "Smart Life devices as tools, without a developer account",
+  "m": "MCP server · Python · QR login",
+  "c": "#FF7A6E",
+  "bg": "#0B0C10",
+  "ts": 0.92
+ },
+ "zerro-mcp": {
+  "t": "Zerro MCP",
+  "s": "Your envelope budget, computed by Zerro's own core",
+  "m": "MCP server · TypeScript · ZenMoney",
+  "c": "#4ADE80",
+  "bg": "#0B0C10"
+ },
+ "slack-personal-mcp": {
+  "t": "Slack Personal MCP",
+  "s": "Slack for AI agents, posting as you",
+  "m": "MCP server · Python · user token",
+  "c": "#F26BA8",
+  "bg": "#0B0C10",
+  "ts": 0.87
+ },
+ "qwen-bar": {
+  "t": "QwenBar",
+  "s": "Qwen Code daemon and its tunnel in the Mac menu bar",
+  "m": "macOS · Swift · AppKit",
+  "c": "#FFB45A",
+  "bg": "#16123A"
+ },
+ "elder-shell": {
+  "t": "elder-shell",
+  "s": "An Android phone reduced to what an older person needs",
+  "m": "Android 14+ · Device Owner · no root",
+  "c": "#3DDC84",
+  "bg": "#08110C"
+ },
+ "morphe-google-photos": {
+  "t": "Morphe Google Photos",
+  "s": "Morphe patches for Google Photos",
+  "m": "fork of Akash-Sriram/morphe-google-photos",
+  "c": "#3DDC84",
+  "bg": "#08110C",
+  "ts": 0.8
+ },
+ "taugram": {
+  "t": "Taugram",
+  "s": "Telegram for macOS with ghost mode",
+  "m": "fork of kidzyaka/taugram · Swift",
+  "c": "#5CB3FF",
+  "bg": "#08111C"
+ },
+ "AyuGramDesktop": {
+  "t": "AyuGram Desktop",
+  "s": "AyuGram on current Telegram Desktop",
+  "m": "fork of AyuGram/AyuGramDesktop · C++",
+  "c": "#5CB3FF",
+  "bg": "#08111C",
+  "ts": 0.95,
+  "shift": 10
+ },
+ "NagramXF-personal": {
+  "t": "Nagram XF, personal build",
+  "s": "Nagram XF plus fixes still waiting upstream",
+  "m": "Android · build scripts · signed APK",
+  "c": "#5CB3FF",
+  "bg": "#08111C",
+  "ts": 0.72
+ },
+ "lumen-webos": {
+  "t": "Lumen",
+  "s": "A calm home screen for rooted LG TVs",
+  "m": "fork of ammar027/lumen-webos · webOS 6+",
+  "c": "#FFB45A",
+  "bg": "#100C0A"
+ },
+ "drowse": {
+  "t": "Drowse",
+  "s": "Idle Claude Code sessions go to sleep",
+  "m": "macOS · Swift · CLI",
+  "c": "#FFB45A",
+  "bg": "#1C1846"
+ },
+ "Awake": {
+  "t": "Awake",
+  "s": "Keeps a Mac awake, lid closed too, until it gets hot",
+  "m": "macOS · Swift · CLI and agent hooks",
+  "c": "#FFB45A",
+  "bg": "#0B1030"
+ },
+ "regram": {
+  "t": "Regram",
+  "s": "Native Telegram for Windows 11 with ghost mode",
+  "m": "fork of Unigram · C# · WinUI",
+  "c": "#5CB3FF",
+  "bg": "#08111C"
+ },
+ "genealogy-atlas": {
+  "t": "Genealogy Atlas",
+  "s": "A family history as trees, maps and sources, in the browser",
+  "m": "React · client-side only · GEDCOM",
+  "c": "#E8C27A",
+  "bg": "#0A121C"
+ },
+ "genealogy-agent-kit": {
+  "t": "Genealogy Agent Kit",
+  "s": "Archival research with evidence, for any coding agent",
+  "m": "skills · CLI · GEDCOM",
+  "c": "#E8C27A",
+  "bg": "#0A121C",
+  "ts": 0.85
+ },
+ "profile": {
+  "t": "Dmitry Avdonkin",
+  "s": "Native apps, network tools and MCP servers",
+  "m": "Swift · Go · Rust · C# · Kotlin · TypeScript · Python",
+  "c": "#E8B04B",
+  "bg": "#0B0E13"
+ }
+}
