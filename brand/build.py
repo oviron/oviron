@@ -7,7 +7,7 @@ from PIL import Image
 S=pathlib.Path(__file__).resolve().parent; F=pathlib.Path.home()/'.cache/oviron-brand'; F.mkdir(parents=True,exist_ok=True)
 for f,u in (('Inter.woff2','https://github.com/rsms/inter/raw/v4.1/docs/font-files/InterVariable.woff2'),('JBM.ttf','https://github.com/JetBrains/JetBrainsMono/raw/v2.304/fonts/variable/JetBrainsMono%5Bwght%5D.ttf')):
     if not (F/f).is_file(): urllib.request.urlretrieve(u,F/f)
- B=json.load(open(S/'brand.json')); names=sys.argv[1:] or [n for n in B]
+B=json.load(open(S/'brand.json')); names=sys.argv[1:] or [n for n in B]
 SH=glob.glob(str(pathlib.Path.home()/'Library/Caches/ms-playwright/chromium_headless_shell-*/*/*headless*shell'))[0]
 M=(S/'mark.svg').read_text()
 def page(b,art,w,h,k):
